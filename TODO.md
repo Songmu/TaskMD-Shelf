@@ -1,0 +1,16 @@
+- Obsidianを使った具体的なタスク管理方法
+    - Dataview
+        - カレンダー表示
+    - Templater
+    - NLDate
+- calendarやリマインダー、日課ツールとの連携や使い分け
+    - Google Calendar
+    - Habitify
+- 外部ツールとの連携案
+    - MCPサーバー
+- 日々の運用具体例
+    - 「明日まで棚上げ」
+    - 自動resume
+    - 未来のタスク登録
+        - 一ヶ月先とか
+    - 自動忘却・自然消滅
