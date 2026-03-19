@@ -323,6 +323,9 @@ GTDでは、タスクを実行できる場所・道具・状況などの「コ�
 **使用例**：
 ```yaml
 contexts: ["work", "computer"]
+```
+
+```yaml
 contexts: "errands"
 ```
 
