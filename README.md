@@ -231,7 +231,7 @@ Based on these principles and practices, achieve a state of **Mind Like Water**.
 ### 📜 Task History Tracking with Git
 By **version-controlling TaskMD with Git**, you can track task registration and status change history. Since the goal is simply to track file change history, manual commits are unnecessary — periodic automatic commits (e.g., every 5 minutes) are sufficient.
 
-> [!TIPS]
+> [!TIP]
 > Adding the following additional properties for history tracking is beneficial. These are expected to be automatically assigned and updated by tools.
 
 | Property       | Type                  | Required | Description          | Details                                                                                            |
